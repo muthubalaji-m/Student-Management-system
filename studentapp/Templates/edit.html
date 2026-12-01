@@ -1,0 +1,11 @@
+{% load static %} 
+<link rel="stylesheet" href="{% static 'css/style.css' %}"> 
+<h2>Edit Student</h2> 
+<form method="POST"> 
+    {% csrf_token %} 
+    Name: <input type="text" name="name" value="{{ student.name }}"><br><br> 
+    Roll: <input type="number" name="roll" value="{{ student.roll_no }}"><br><br> 
+    Dept: <input type="text" name="dept" value="{{ student.department }}"><br><br> 
+    Year: <input type="number" name="year" value="{{ student.year }}"><br><br> 
+    <button type="submit">Update</button> 
+</form> 

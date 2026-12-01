@@ -1,0 +1,11 @@
+{% load static %} 
+<link rel="stylesheet" href="{% static 'css/style.css' %}"> 
+<h2>Add Student</h2> 
+<form method="POST"> 
+{% csrf_token %} 
+Name: <input type="text" name="name"><br><br> 
+Roll No: <input type="number" name="roll"><br><br> 
+Department: <input type="text" name="dept"><br><br> 
+Year: <input type="number" name="year"><br><br> 
+<button type="submit">Add</button> 
+</form> 
